@@ -19,7 +19,7 @@ def load_model():
 
 
 # Load and encode the ocean background video
-with open("static/ocean.mp4", "rb") as video_file:
+with open("ocean.mp4", "rb") as video_file:
     video_bytes = video_file.read()
 
 video_base64 = base64.b64encode(video_bytes).decode("utf-8")
